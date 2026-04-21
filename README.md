@@ -2,7 +2,7 @@
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/iamkanishka/checkout-go.svg)](https://pkg.go.dev/github.com/iamkanishka/checkout-go)
 [![CI](https://github.com/iamkanishka/checkout-go/actions/workflows/ci.yml/badge.svg)](https://github.com/iamkanishka/checkout-go/actions)
-[![Go Report Card](https://goreportcard.com/badge/github.com/iamkanishka/checkout-go)](https://goreportcard.com/report/github.com/iamkanishka/checkout-go)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Production-grade Go client for the [Checkout.com API](https://www.checkout.com/docs).
@@ -10,21 +10,60 @@ All 168 endpoints. Zero external dependencies. Race-detector clean.
 
 ---
 
-## Package layout
+## Features
 
-```
-github.com/iamkanishka/checkout-go          ← checkout.go only; New(), Client, Config
-github.com/iamkanishka/checkout-go/payments ← Payments, Flow, Links, Hosted, Contexts, Setups, Methods
-github.com/iamkanishka/checkout-go/vault    ← Tokens, Instruments, Customers, Transfers, Balances,
-│                                           Forex, CardMetadata, NetworkTokens, AccountUpdater,
-│                                           ApplePay, GooglePay, Forward, Compliance,
-│                                           AgenticCommerce, Sessions, Reports, FinancialActions
-github.com/iamkanishka/checkout-go/disputes ← Disputes, Workflows
-github.com/iamkanishka/checkout-go/issuing  ← Cards, Cardholders, Controls, Platforms, Identity
-github.com/iamkanishka/checkout-go/webhook  ← Verify, ErrInvalidSignature, Event
-github.com/iamkanishka/checkout-go/errs     ← APIError
-github.com/iamkanishka/checkout-go/option   ← WithIdempotencyKey
-```
+### Core Client
+- Initialize SDK (`New`)
+- Client and configuration management
+
+### Payments
+- Payments processing
+- Payment flows
+- Payment links
+- Hosted payments
+- Payment contexts
+- Setup flows
+- Payment methods
+
+### Vault & Financial Services
+- Tokenization
+- Instruments management
+- Customer profiles
+- Transfers
+- Balance management
+- Forex
+- Card metadata
+- Network tokens
+- Account updater
+- Apple Pay & Google Pay
+- Forwarding
+- Compliance
+- Agentic commerce
+- Sessions
+- Reports
+- Financial actions
+
+### Disputes
+- Dispute management
+- Workflow handling
+
+### Issuing
+- Cards
+- Cardholders
+- Controls
+- Platforms
+- Identity
+
+### Webhooks
+- Signature verification
+- Event parsing
+- Invalid signature error handling
+
+### Error Handling
+- API error structures
+
+### Utilities
+- Idempotency support (e.g., idempotency keys)
 
 The root package contains **exactly one Go source file** (`checkout.go`).
 All service logic lives in typed sub-packages.
